@@ -1,0 +1,11 @@
+{
+  "name": "GURU APPROVAL BOT",
+  "description": "Telegram channel and group join request manager",
+  "buildpacks": [{"url": "heroku/python"}],
+  "formation": {"worker": {"quantity": 1, "size": "basic"}},
+  "env": {
+    "BOT_TOKEN": {"description": "Token from @BotFather", "required": true},
+    "OWNER_ID": {"description": "Your numeric Telegram user ID", "required": true},
+    "DATABASE_URL": {"description": "Heroku Postgres connection URL", "required": false}
+  }
+}
